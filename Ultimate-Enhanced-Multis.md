@@ -1,6 +1,6 @@
-## Download
+## Download:
 
-### Complete Link
+### Complete Link:
 
  * URL: http://pan.baidu.com/s/1qXDiLa8
 
@@ -15,7 +15,7 @@
 * LA Scoring Strings II\Multis\*.nkm: Core files you must download
 * Extras: Demo videos, and perhaps template project for Cubase, Reaper, Logic Pro, .... *in future*
 
-## Installation:
+## Installation
 
 * Requires LASS Legato Sordino to load the entire multi (Sordino is included in the bundle edition of UEM v2 provided by eviluess)
 
@@ -224,8 +224,3 @@ QQ: 1378820676
 
 Video Demo: https://www.youtube.com/watch?v=jGiHeJN0qjk
 
-## DONATE
-
-If you think my work help you a lot, you could donate in the following ways:
-
-A: Paypal
