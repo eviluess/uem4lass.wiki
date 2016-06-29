@@ -4,7 +4,7 @@
 
  * URL: http://pan.baidu.com/s/1qXDiLa8
 
- * Password When Prompt： 05sn
+ * Password When Prompt: 05sn
 
 ### Selective Download:
  
