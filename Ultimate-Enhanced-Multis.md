@@ -1,8 +1,11 @@
 ## Installation:
 
 * Requires LASS Legato Sordino to load the entire multi (Sordino is included in the bundle edition of UEM v2 provided by eviluess)
+
 * It should share the same parent folder with the Sordino library (By using the KontaktLibraryRegister, libraries can be stored separately)
+
 * The Sordino Library must be renamed to "LASS Legato Sordino"
+
 * Unpack the setup.7z and run the setup.bat to copy pictures into Kontakt's directory, otherwise the controls will be nightmare. (OCX men should copy them manually)
 
 ## Manual:
@@ -20,13 +23,13 @@ C: Long Notes with Note Head Shaping
 
 D: Spiccato
 
-#D：Harmonic (Depending on whether the samples are provided)
+\#D：Harmonic (Depending on whether the samples are provided)
 
 E: Staccato
 
 F：Pizzicato
 
-#F：Bartock Bass Pizzicato (Depending on whether the samples are provided)
+\#F：Bartock Bass Pizzicato (Depending on whether the samples are provided)
 
 
 Velocity alters the specified modes while doing KSW:
@@ -127,13 +130,16 @@ CC90*: Turning off the tuning table script
 CC121: Reset. Except the Pattern Table. (Can reset Pattern Index to C)
 
 ### Trill:
-To activate the Trill Articulation in Whole Mode, just hit the #C in higher velocity (>99)
 
-To activate the Trill Articulation in Half Mode, just touch the #C in lower velocity (<=99)
+* To activate the Trill Articulation in Whole Mode, just hit the #C in higher velocity (>99)
 
-To select the key for trill, press C~B below the KSW zone (One octave below KSW)
+* To activate the Trill Articulation in Half Mode, just touch the #C in lower velocity (<=99)
 
-Selecting Rhythm Pattern: press C~B below the KSW zone (One octave below KSW)
+* To select the key for trill, press C~B below the KSW zone (One octave below KSW)
+
+### Selecting Rhythm Pattern:
+
+Press C~B below the KSW zone (One octave below KSW)
 
 ### To play certain Articulation, send MIDI messages to corresponding channel:
 
