@@ -1,3 +1,13 @@
+## Introduction
+
+* 9 Articulation just in 1 MIDI track
+* Crossfade between Sustain, tremolo and sordino
+* Can shape the head of long notes with individual mix level and slam of short notes
+* Fix bugs coming with the factory, and correct the pitch, time and range of almost each samples
+* To recude the usage of CPU, RAM and DISK, the Ecnomy Mode is implemented
+* Video demo: http://v.qq.com/page/i/d/y/i03095lm1dy.html (Can be found inside the extra folder)
+* Video guide: check the "1st edition" inside the extra folder
+
 ## Download:
 
 ### Complete Link:
@@ -214,6 +224,8 @@ To reset all controllers, click All CCs
 
 * Almost all sample of long notes' pitch, timing are also re-tuned
 
+* Fix the range issue of some instruments
+
 ----------------------
 
 If you have any question, please contact me.
@@ -222,6 +234,3 @@ E-Mail: eviluess@qq.com
 
 QQ: 1378820676
 
-Video Demo: https://www.youtube.com/watch?v=jGiHeJN0qjk
-
-Can also be found inside the extra folder.
