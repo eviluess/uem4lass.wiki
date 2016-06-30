@@ -1,14 +1,16 @@
 ## Your Obligations
 
 Without restricting the generality of the foregoing you shall not, nor give anyone permission to
-* duplicate, rent, lease, alter, modify, translate, reverse engineer, decompile, disassemble or create derivative works based on the Software
-* make access to the Software available to others in connection with a service bureau, application service provider, or similar business
-* export or re-export the Software either directly or indirectly, without the prior written consent of IL and without the required export license.
+* Duplicate, rent, lease, alter, modify, translate, reverse engineer, decompile, disassemble or create derivative works based on the Software
+* Make access to the Software available to others in connection with a service bureau, application service provider, or similar business
+* Export or re-export the Software either directly or indirectly, without the prior written consent of IL and without the required export license.
 
 
 ## Introduction
 
 * 9 Articulation just in 1 MIDI track
+* The loudness of all articulation and instruments are balanced
+* Allow real-time 3D positioning via MIDI controllers
 * Crossfade between Sustain, tremolo and sordino
 * Can shape the head of long notes with individual mix level and slam of short notes
 * Fix bugs coming with the factory, and correct the pitch, time and range of almost each samples
