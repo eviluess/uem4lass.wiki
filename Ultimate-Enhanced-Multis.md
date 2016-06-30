@@ -1,3 +1,11 @@
+## Your Obligations
+
+Without restricting the generality of the foregoing you shall not, nor give anyone permission to
+* duplicate, rent, lease, alter, modify, translate, reverse engineer, decompile, disassemble or create derivative works based on the Software
+* make access to the Software available to others in connection with a service bureau, application service provider, or similar business
+* export or re-export the Software either directly or indirectly, without the prior written consent of IL and without the required export license.
+
+
 ## Introduction
 
 * 9 Articulation just in 1 MIDI track
