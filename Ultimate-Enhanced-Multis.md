@@ -43,6 +43,8 @@ Without restricting the generality of the foregoing you shall not, nor give anyo
 
 * Unpack the setup.7z and run the setup.bat to copy pictures into Kontakt's directory, otherwise the controls will be nightmare. (OCX men should copy them manually)
 
+* Kontakt 5 (5.5.1 or higher) is required 
+
 ## Manual:
 
 * Load XXXXX Ultimate in the multi tab
