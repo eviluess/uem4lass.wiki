@@ -46,7 +46,7 @@ Without restricting the generality of the foregoing you shall not, nor give anyo
 ## Manual:
 
 * Load XXXXX Ultimate in the multi tab
-* ARC Channel: 16
+* MIDI Input Channel: 16
 
 ### Key Switch:
 Close to the lowest note of the selected instrument
