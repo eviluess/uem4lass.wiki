@@ -45,7 +45,8 @@ Without restricting the generality of the foregoing you shall not, nor give anyo
 
 ## Manual:
 
-ARC Channel 16
+* Load XXXXX Ultimate in the multi tab
+* ARC Channel: 16
 
 ### Key Switch:
 Close to the lowest note of the selected instrument
