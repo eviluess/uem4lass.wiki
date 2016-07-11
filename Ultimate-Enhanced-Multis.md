@@ -22,9 +22,7 @@ Without restricting the generality of the foregoing you shall not, nor give anyo
 
 ### Complete Link:
 
- * URL: http://pan.baidu.com/s/1qXDiLa8
-
- * Password When Prompt: 05sn
+ Contact me (See below) to fetch the download url.
 
 ### Selective Download:
  
