@@ -4,6 +4,7 @@ Without restricting the generality of the foregoing you shall not, nor give anyo
 * Duplicate, rent, lease, alter, modify, translate, reverse engineer, decompile, disassemble or create derivative works based on the Software
 * Make access to the Software available to others in connection with a service bureau, application service provider, or similar business
 * Export or re-export the Software either directly or indirectly, without the prior written consent of IL and without the required export license.
+* If your music work contains information of instruments in using, you must add "LASS2 Enhanced Multis v2 by Eviluess" in the list.
 
 
 ## Introduction
