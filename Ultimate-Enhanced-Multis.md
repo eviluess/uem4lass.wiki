@@ -44,7 +44,9 @@ Without restricting the generality of the foregoing you shall not, nor give anyo
 
 * Unpack the setup.7z and run the setup.bat to copy pictures into Kontakt's directory, otherwise the controls will be nightmare. (OCX men should copy them manually)
 
-* Kontakt 5 (5.5.1 or higher) is required 
+* Kontakt 5 (5.5.1 or higher) is required. Recommended using the [HD Edition]https://github.com/eviluess/kontakt_hd/wiki/Native-Instruments-Kontakt-with-SymphonicChoirs-HD-Edition-for-Windows)
+
+* Add 2 Libraies into Kontakt: LA Scoring Strings II and LASS Legato Sordino
 
 ## Manual:
 
