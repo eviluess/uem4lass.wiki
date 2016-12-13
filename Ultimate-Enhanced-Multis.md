@@ -248,11 +248,5 @@ E-Mail: eviluess@hotmail.com / eviluess@qq.com
 
 QQ: 1378820676
 
-Donate:
-
-[$2 via Paypal](https://www.paypal.me/Eviluess/2usd)
-
-[$5 via Paypal](https://www.paypal.me/Eviluess/5usd)
-
-[$10 via Paypal](https://www.paypal.me/Eviluess/10usd)
+Donate via Paylay:  [$1](https://www.paypal.me/Eviluess/1usd) / [$2](https://www.paypal.me/Eviluess/2usd) / [$5](https://www.paypal.me/Eviluess/5usd) / [$10](https://www.paypal.me/Eviluess/10usd)
 
