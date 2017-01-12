@@ -244,6 +244,8 @@ To reset all controllers, click All CCs
 
 If you have any question, including the download URL, please contact me.
 
+Facebook: eviluess@qq.com
+
 E-Mail: eviluess@hotmail.com / eviluess@qq.com
 
 QQ: 1378820676
