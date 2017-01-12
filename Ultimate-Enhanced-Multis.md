@@ -248,5 +248,7 @@ E-Mail: eviluess@hotmail.com / eviluess@qq.com
 
 QQ: 1378820676
 
+LINE: eviluess ![Or via QR Code](https://github.com/eviluess/uem4lass/blob/master/mpay2eviluess.png)
+
 Donate via Paylay:  [$1](https://www.paypal.me/Eviluess/1usd) / [$2](https://www.paypal.me/Eviluess/2usd) / [$5](https://www.paypal.me/Eviluess/5usd) / [$10](https://www.paypal.me/Eviluess/10usd)
 
