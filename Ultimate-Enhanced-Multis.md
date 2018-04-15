@@ -250,6 +250,8 @@ Facebook: eviluess@qq.com
 
 E-Mail: eviluess@hotmail.com / eviluess@qq.com
 
+WeChat: eviluess
+
 QQ: 1378820676
 
 LINE: eviluess ![Or via QR Code](https://github.com/eviluess/uem4lass/raw/master/line.jpg)
