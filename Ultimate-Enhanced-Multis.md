@@ -16,7 +16,7 @@ Without restricting the generality of the foregoing you shall not, nor give anyo
 * Can shape the head of long notes with individual mix level and slam of short notes
 * Fix bugs coming with the factory, and correct the pitch, time and range of almost each samples
 * To recude the usage of CPU, RAM and DISK, the Ecnomy Mode is implemented
-* Video demo: http://v.qq.com/page/i/d/y/i03095lm1dy.html (Can be found inside the extra folder)
+* Video demo: https://www.bilibili.com/video/av34462624/ (Can be found inside the extra folder)
 * Video guide: check the "1st edition" inside the extra folder
 
 ## Download:
