@@ -55,6 +55,8 @@ Without restricting the generality of the foregoing you shall not, nor give anyo
 * Load XXXXX Ultimate in the multi tab
 * MIDI Input Channel: 16
 
+  **For Reaper Users, you can insert the "MIDI Tool" before kontakt to route channels into 16.**
+
 ### Key Switch:
 Close to the lowest note of the selected instrument (Different from the demo video)
 
