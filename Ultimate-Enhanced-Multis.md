@@ -30,7 +30,7 @@ Without restricting the generality of the foregoing you shall not, nor give anyo
  If you have LASS2 & it's sordino library, you just need to download the following contents:
 
 * Wiki: A link to this page
-* LA Scoring Strings II\setup.7z: This resolves all the GUI issue
+* LA Scoring Strings II\setup-win-mac.zip: This resolves all the GUI issue
 * LA Scoring Strings II\Multis\*.nkm: Core files you must download
 * Extras: Demo videos, and perhaps template project for Cubase, Reaper, Logic Pro, .... *in future*
 
@@ -44,11 +44,11 @@ Without restricting the generality of the foregoing you shall not, nor give anyo
 
 * The Sordino Library must be renamed to "LASS Legato Sordino"
 
-* Unpack the setup.7z and run the setup.bat to copy pictures into Kontakt's directory, otherwise the controls will be nightmare. (OCX men should copy them manually)
+* Unpack the setup-win-mac.zip and run the setup to copy pictures into Kontakt's directory, otherwise the controls will be nightmare. (You could copy them manually too)
 
 * Kontakt 5 (5.5.1 or higher) is required. Recommended using the [HD Edition]https://github.com/eviluess/kontakt_hd/wiki/Native-Instruments-Kontakt-with-SymphonicChoirs-HD-Edition-for-Windows)
 
-* Add 2 Libraies into Kontakt: LA Scoring Strings II and LASS Legato Sordino
+* Add 2 Libraries into Kontakt: LA Scoring Strings II and LASS Legato Sordino
 
 ## Manual:
 
@@ -56,7 +56,7 @@ Without restricting the generality of the foregoing you shall not, nor give anyo
 * MIDI Input Channel: 16
 
 ### Key Switch:
-Close to the lowest note of the selected instrument
+Close to the lowest note of the selected instrument (Different from the demo video)
 
 Absolute Key Switch Assignment:
 
@@ -248,7 +248,7 @@ If you have any question, including the download URL, please contact me.
 
 Facebook: eviluess@qq.com
 
-E-Mail: eviluess@hotmail.com / eviluess@qq.com
+E-Mail: eviluess@gmail.com / eviluess@hotmail.com / eviluess@qq.com
 
 WeChat: eviluess
 
