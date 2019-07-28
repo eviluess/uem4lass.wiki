@@ -17,7 +17,24 @@ Without restricting the generality of the foregoing you shall not, nor give anyo
 * Fix bugs coming with the factory, and correct the pitch, time and range of almost each samples
 * To recude the usage of CPU, RAM and DISK, the Ecnomy Mode is implemented
 * Video demo: https://www.bilibili.com/video/av34462624/ (Can be found inside the extra folder)
-* Video guide: check the "1st edition" inside the extra folder
+* Video guide: check the "1st edition" inside the extra folder, or view the online resource:
+
+LASS2 Project work-through Video Demo：
+
+https://www.bilibili.com/video/av34462624/
+
+Mirror: http://v.qq.com/page/i/d/y/i03095lm1dy.html
+
+Lass2 Demo Song Score-Tracking Video：
+
+https://www.bilibili.com/video/av35105495
+
+Mirror: http://www.acfun.cn/v/ac3858984
+
+Pop Song Demo：
+
+https://www.bilibili.com/video/av35368186
+
 
 ## Download:
 
