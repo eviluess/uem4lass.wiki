@@ -265,9 +265,11 @@ To reset all controllers, click All CCs
 
 If you have any question, including the download URL, please contact me.
 
-Facebook: eviluess@qq.com
+Facebook/Instagram: eviluess@hotmail.com
 
-E-Mail: eviluess@gmail.com / eviluess@hotmail.com / eviluess@qq.com
+E-Mail: eviluess@hotmail.com / eviluess@gmail.com / eviluess@qq.com
+
+Telegram: https://telegram.me/eviluess
 
 WeChat: eviluess
 
