@@ -265,17 +265,18 @@ To reset all controllers, click All CCs
 
 If you have any question, including the download URL, please contact me.
 
-Facebook/Instagram: eviluess@hotmail.com
+Telegram: https://telegram.me/eviluess
 
 E-Mail: eviluess@hotmail.com / eviluess@gmail.com / eviluess@qq.com
 
-Telegram: https://telegram.me/eviluess
+Facebook/Instagram: eviluess@hotmail.com
 
 WeChat: eviluess
 
 QQ: 1378820676
 
-LINE: eviluess ![Or via QR Code](https://github.com/eviluess/uem4lass/raw/master/line.jpg)
+LINE: eviluess ![Or via QR Code](https://github.com/eviluess/eviluess.github.io/releases/download/line-qr/line.png)
 
-Donate via Paylay:  [$1](https://www.paypal.me/Eviluess/1usd) / [$2](https://www.paypal.me/Eviluess/2usd) / [$5](https://www.paypal.me/Eviluess/5usd) / [$10](https://www.paypal.me/Eviluess/10usd)
+[Donate](https://github.com/eviluess/eviluess.github.io/wiki/donate)
+
 
